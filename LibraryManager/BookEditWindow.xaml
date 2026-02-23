@@ -1,0 +1,46 @@
+<Window x:Class="LibraryManager.BookEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавить/Редактировать книгу" Height="400" Width="450"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Название:" Margin="0,0,0,5"/>
+        <TextBox x:Name="TitleTextBox" Grid.Row="1" Margin="0,0,0,15"/>
+
+        <TextBlock Grid.Row="2" Text="Автор:" Margin="0,0,0,5"/>
+        <ComboBox x:Name="AuthorComboBox" Grid.Row="3" Margin="0,0,0,15" DisplayMemberPath="FullName"/>
+
+        <TextBlock Grid.Row="4" Text="Жанр:" Margin="0,0,0,5"/>
+        <ComboBox x:Name="GenreComboBox" Grid.Row="5" Margin="0,0,0,15" DisplayMemberPath="Name"/>
+
+        <TextBlock Grid.Row="6" Text="Год издания:" Margin="0,0,0,5"/>
+        <TextBox x:Name="PublishYearTextBox" Grid.Row="7" Margin="0,0,0,15"/>
+
+        <TextBlock Grid.Row="8" Text="ISBN:" Margin="0,0,0,5"/>
+        <TextBox x:Name="IsbnTextBox" Grid.Row="9" Margin="0,0,0,15"/>
+
+        <TextBlock Grid.Row="10" Text="Количество на складе:" Margin="0,0,0,5"/>
+        <TextBox x:Name="QuantityTextBox" Grid.Row="11" Margin="0,0,0,15"/>
+
+        <StackPanel Grid.Row="12" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20,0,0">
+            <Button x:Name="SaveButton" Content="Сохранить" Click="SaveButton_Click" Margin="0,0,10,0"/>
+            <Button Content="Отмена" Click="CancelButton_Click" IsCancel="True"/>
+        </StackPanel>
+    </Grid>
+</Window>
